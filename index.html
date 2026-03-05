@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CashHomesNC | We Buy Houses for Cash — Garner, Raleigh & Triangle NC</title>
+<meta name="description" content="Sell your house fast for cash in Garner, Raleigh, and the Triangle. No repairs, no agents, no fees. Local cash home buyer — close in as few as 7 days. Call 919-621-1248.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --navy:#1b2a3d;--navy-deep:#14202f;--navy-dark:#0f1824;
+  --mint:#3be8b0;--mint-dark:#2fd19c;--mint-dim:rgba(59,232,176,.12);
+  --black:#000000;--dark:#111;
+  --white:#ffffff;--offwhite:#f5f5f3;--light-gray:#e8e8e8;
+  --body-light:rgba(255,255,255,.65);--body-dark:#777;
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'Manrope',sans-serif;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--white);line-height:1.7;background:var(--navy-dark);overflow-x:hidden}
+h1,h2,h3{line-height:1.15}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.container{max-width:1200px;margin:0 auto;padding:0 40px}
+
+/* ========== NAV ========== */
+nav{position:fixed;top:0;left:0;right:0;z-index:999;padding:24px 40px;display:flex;align-items:flex-start;justify-content:space-between;transition:background .4s,padding .3s}
+nav.scrolled{background:rgba(15,24,36,.95);backdrop-filter:blur(12px);padding:16px 40px}
+.nav-logo{display:flex;flex-direction:column;align-items:center;gap:0}
+.nav-logo-letters{font-family:var(--sans);font-weight:800;font-size:1.8rem;letter-spacing:.15em;color:var(--white);line-height:1.1;text-align:center}
+.nav-logo-letters span{display:block}
+.nav-logo-divider{width:28px;height:2px;background:var(--white);margin:4px auto}
+.nav-logo-sub{font-family:var(--sans);font-size:.65rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--body-light);margin-top:4px;text-align:center}
+.nav-right{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.nav-link{font-family:var(--sans);font-size:.8rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--mint);transition:opacity .2s}
+.nav-link:hover{opacity:.7}
+.nav-call-label{font-size:.72rem;color:var(--body-light);font-weight:400;letter-spacing:.05em}
+.nav-phone{font-family:var(--sans);font-size:1.5rem;font-weight:700;color:var(--mint);letter-spacing:.04em}
+.nav-phone-line{width:40px;height:3px;background:var(--white);margin-top:6px}
+
+/* ========== HERO ========== */
+.hero{min-height:100vh;position:relative;display:flex;align-items:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;z-index:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover}
+.hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(27,42,61,.88) 0%,rgba(20,32,47,.75) 40%,rgba(15,24,36,.85) 100%)}
+.hero-inner{position:relative;z-index:1;width:100%;max-width:1200px;margin:0 auto;padding:140px 40px 80px;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.hero-text-area{}
+.hero-kicker{font-family:var(--sans);font-size:.85rem;font-weight:500;color:var(--mint);letter-spacing:.08em;margin-bottom:12px}
+.hero-title{font-family:var(--sans);font-size:4.5rem;font-weight:800;color:var(--white);line-height:1.05;letter-spacing:-.02em;text-transform:uppercase;margin-bottom:24px}
+.hero-desc{font-size:.95rem;color:var(--body-light);max-width:480px;line-height:1.8}
+
+/* Black card with white border (matching template exactly) */
+.card-form{position:relative;background:var(--black);padding:48px 40px;max-width:460px}
+.card-form::before{content:'';position:absolute;top:-8px;left:-8px;right:-8px;bottom:-8px;border:2px solid rgba(255,255,255,.25);pointer-events:none}
+.card-form h3{font-family:var(--sans);font-size:2rem;font-weight:800;color:var(--mint);text-transform:uppercase;letter-spacing:.02em;line-height:1.15;margin-bottom:8px}
+.card-form .form-sub{font-size:.85rem;color:var(--body-light);margin-bottom:28px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:0}
+.form-group{margin-bottom:16px}
+.form-group label{display:block;font-size:.72rem;font-weight:600;color:var(--mint);letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+.form-group input,.form-group textarea,.form-group select{width:100%;padding:12px 14px;background:var(--white);border:none;border-radius:0;font-family:var(--sans);font-size:.88rem;color:var(--dark);outline:none}
+.form-group input::placeholder,.form-group textarea::placeholder{color:#aaa}
+.form-group textarea{height:80px;resize:none}
+.form-btn{width:100%;padding:16px;background:var(--mint);color:var(--navy-dark);font-family:var(--sans);font-weight:700;font-size:.9rem;letter-spacing:.08em;text-transform:uppercase;border:none;cursor:pointer;transition:background .2s,transform .15s;margin-top:8px}
+.form-btn:hover{background:var(--mint-dark);transform:translateY(-2px)}
+
+/* ========== STATS BAR ========== */
+.stats-bar{background:var(--navy);padding:48px 0;border-top:1px solid rgba(255,255,255,.06);border-bottom:1px solid rgba(255,255,255,.06)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.stat-item .stat-num{font-family:var(--sans);font-size:2.8rem;font-weight:800;color:var(--mint)}
+.stat-item .stat-label{font-size:.78rem;color:var(--body-light);letter-spacing:.08em;text-transform:uppercase;margin-top:4px}
+
+/* ========== SERVICES (white section, matching template) ========== */
+.services-section{background:var(--offwhite);padding:80px 0;text-align:center}
+.services-brand{font-family:var(--serif);font-size:1.4rem;font-weight:500;color:var(--navy);letter-spacing:.03em;margin-bottom:8px}
+.services-title{font-family:var(--sans);font-size:3rem;font-weight:800;color:var(--navy-dark);text-transform:uppercase;letter-spacing:.02em;margin-bottom:60px}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;align-items:flex-start;position:relative;max-width:960px;margin:0 auto}
+/* connector lines between icons */
+.services-grid::before{content:'';position:absolute;top:60px;left:calc(33.33% + 20px);width:calc(33.33% - 40px);height:1px;background:var(--mint);opacity:.5}
+.services-grid::after{content:'';position:absolute;top:60px;left:calc(66.66% + 20px);width:calc(33.33% - 40px);height:1px;background:var(--mint);opacity:.5}
+.service-card{text-align:center;padding:0 20px}
+.service-icon-wrap{width:120px;height:120px;background:var(--navy-dark);margin:0 auto 24px;position:relative;display:flex;align-items:center;justify-content:center}
+/* Mint corner brackets like the template */
+.service-icon-wrap::before{content:'';position:absolute;top:-6px;left:-6px;width:30px;height:30px;border-top:3px solid var(--mint);border-left:3px solid var(--mint)}
+.service-icon-wrap::after{content:'';position:absolute;bottom:-6px;right:-6px;width:30px;height:30px;border-bottom:3px solid var(--mint);border-right:3px solid var(--mint)}
+.service-icon-wrap svg{width:44px;height:44px;fill:var(--mint)}
+.service-card h4{font-family:var(--serif);font-size:1.2rem;font-weight:600;color:var(--navy);margin-bottom:10px;letter-spacing:.02em}
+.service-card p{font-size:.85rem;color:var(--body-dark);line-height:1.7;max-width:280px;margin:0 auto}
+
+/* ========== PHOTO GALLERY (matching template layout) ========== */
+.gallery-section{padding:0;display:grid;grid-template-columns:1fr 1fr;min-height:400px}
+.gallery-img{overflow:hidden;position:relative;min-height:350px}
+.gallery-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.gallery-img:hover img{transform:scale(1.03)}
+
+/* ========== SITUATIONS (parallax dark section) ========== */
+.situations-section{position:relative;padding:80px 0;overflow:hidden}
+.situations-bg{position:absolute;inset:0;z-index:0}
+.situations-bg img{width:100%;height:100%;object-fit:cover;opacity:.2}
+.situations-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,var(--navy-dark),rgba(27,42,61,.95))}
+.situations-inner{position:relative;z-index:1}
+.situations-inner .section-kicker{font-size:.75rem;font-weight:600;color:var(--mint);letter-spacing:.15em;text-transform:uppercase;margin-bottom:8px}
+.situations-inner .section-heading{font-family:var(--sans);font-size:2.6rem;font-weight:800;color:var(--white);text-transform:uppercase;letter-spacing:.02em;margin-bottom:16px}
+.situations-inner .section-desc{font-size:.92rem;color:var(--body-light);max-width:520px;margin-bottom:48px}
+.sit-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.sit-card{position:relative;height:240px;overflow:hidden;cursor:default}
+.sit-card img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.sit-card:hover img{transform:scale(1.06)}
+.sit-card-overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(0,0,0,.8) 100%);display:flex;align-items:flex-end;padding:20px}
+.sit-card-overlay span{font-family:var(--sans);font-weight:700;font-size:.9rem;color:var(--white);text-transform:uppercase;letter-spacing:.06em}
+.sit-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.sit-tag{padding:8px 18px;border:1px solid rgba(255,255,255,.2);font-size:.78rem;font-weight:500;color:var(--body-light);letter-spacing:.04em;transition:all .2s;cursor:default}
+.sit-tag:hover{border-color:var(--mint);color:var(--mint)}
+
+/* ========== ABOUT + CONTACT (parallax dark, matching template bottom) ========== */
+.about-contact-section{position:relative;padding:80px 0;overflow:hidden}
+.about-contact-bg{position:absolute;inset:0;z-index:0}
+.about-contact-bg img{width:100%;height:100%;object-fit:cover;opacity:.15}
+.about-contact-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(20,32,47,.92),rgba(27,42,61,.88))}
+.about-contact-inner{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.about-area{}
+.about-area .kicker{font-size:.75rem;font-weight:500;color:var(--body-light);letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+.about-area h2{font-family:var(--sans);font-size:2.2rem;font-weight:800;color:var(--mint);text-transform:uppercase;letter-spacing:.02em;margin-bottom:20px}
+.about-area p{font-size:.9rem;color:var(--body-light);line-height:1.8;margin-bottom:16px}
+.about-area .about-link{display:inline-flex;align-items:center;gap:8px;color:var(--mint);font-size:.85rem;font-weight:600;letter-spacing:.06em;margin-top:8px;transition:gap .2s}
+.about-area .about-link:hover{gap:14px}
+.about-area .about-link svg{width:20px;height:20px;fill:var(--mint)}
+.about-stats{display:flex;gap:32px;margin-top:28px;padding-top:24px;border-top:1px solid rgba(255,255,255,.1)}
+.about-stat .a-num{font-family:var(--sans);font-size:1.8rem;font-weight:800;color:var(--mint)}.about-stat .a-label{font-size:.7rem;color:var(--body-light);letter-spacing:.06em;text-transform:uppercase}
+
+/* Areas section inside about */
+.areas-block{margin-top:36px;padding-top:28px;border-top:1px solid rgba(255,255,255,.1)}
+.areas-block h4{font-size:.75rem;font-weight:600;color:var(--mint);letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
+.area-tags{display:flex;flex-wrap:wrap;gap:6px}
+.area-tag{padding:6px 14px;border:1px solid rgba(255,255,255,.12);font-size:.75rem;color:var(--body-light);letter-spacing:.03em;transition:all .2s}
+.area-tag:hover{border-color:var(--mint);color:var(--mint)}
+
+/* ========== FOOTER ========== */
+footer{background:var(--navy-dark);padding:32px 0;border-top:1px solid rgba(255,255,255,.06)}
+.footer-inner{display:flex;justify-content:space-between;align-items:center}
+.footer-icon svg{width:28px;height:28px;fill:var(--mint)}
+.footer-copy{font-size:.75rem;color:rgba(255,255,255,.35);letter-spacing:.03em}
+.footer-socials{display:flex;gap:12px}
+.footer-socials a{width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;transition:background .2s}
+.footer-socials a:hover{background:var(--mint)}
+.footer-socials svg{width:16px;height:16px;fill:var(--white)}
+
+/* ========== ANIMATIONS ========== */
+@keyframes fadeUp{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes fadeLeft{from{opacity:0;transform:translateX(-40px)}to{opacity:1;transform:translateX(0)}}
+@keyframes fadeRight{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:translateX(0)}}
+@keyframes scaleIn{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:scale(1)}}
+@keyframes slideDown{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:translateY(0)}}
+@keyframes countPulse{0%{transform:scale(1)}50%{transform:scale(1.05)}100%{transform:scale(1)}}
+@keyframes lineGrow{from{width:0}to{width:100%}}
+
+/* Scroll reveal base */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .8s cubic-bezier(.25,.46,.45,.94),transform .8s cubic-bezier(.25,.46,.45,.94)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-left{opacity:0;transform:translateX(-40px);transition:opacity .8s cubic-bezier(.25,.46,.45,.94),transform .8s cubic-bezier(.25,.46,.45,.94)}
+.reveal-left.visible{opacity:1;transform:translateX(0)}
+.reveal-right{opacity:0;transform:translateX(40px);transition:opacity .8s cubic-bezier(.25,.46,.45,.94),transform .8s cubic-bezier(.25,.46,.45,.94)}
+.reveal-right.visible{opacity:1;transform:translateX(0)}
+.reveal-scale{opacity:0;transform:scale(.92);transition:opacity .7s ease,transform .7s ease}
+.reveal-scale.visible{opacity:1;transform:scale(1)}
+
+/* Stagger delays */
+.delay-1{transition-delay:.1s}.delay-2{transition-delay:.2s}.delay-3{transition-delay:.3s}.delay-4{transition-delay:.4s}.delay-5{transition-delay:.5s}.delay-6{transition-delay:.6s}
+
+/* Hero entrance animations */
+.hero-text-area{animation:fadeLeft 1s .3s both}
+.card-form{animation:fadeRight 1s .5s both}
+.hero-kicker{animation:fadeIn 1s .6s both}
+.hero-title{animation:fadeUp 1s .4s both}
+.hero-desc{animation:fadeIn 1s .8s both}
+
+/* Nav entrance */
+nav{animation:slideDown .6s .2s both}
+
+/* Parallax backgrounds */
+.parallax-bg{will-change:transform;transition:transform .1s linear}
+
+/* Stat counter animation */
+.stat-num{transition:all .6s ease}
+.stat-item.visible .stat-num{animation:countPulse .4s ease}
+
+/* Service icon hover effects */
+.service-icon-wrap{transition:transform .4s ease,box-shadow .4s ease}
+.service-card:hover .service-icon-wrap{transform:translateY(-6px);box-shadow:0 12px 32px rgba(59,232,176,.15)}
+.service-icon-wrap::before,.service-icon-wrap::after{transition:all .4s ease}
+.service-card:hover .service-icon-wrap::before{width:40px;height:40px;border-color:var(--mint)}
+.service-card:hover .service-icon-wrap::after{width:40px;height:40px;border-color:var(--mint)}
+
+/* Gallery hover */
+.gallery-img::after{content:'';position:absolute;inset:0;background:rgba(59,232,176,.08);opacity:0;transition:opacity .4s}.gallery-img:hover::after{opacity:1}
+.gallery-img{position:relative}
+
+/* Situation card overlay animation */
+.sit-card-overlay{transition:padding .3s ease}
+.sit-card:hover .sit-card-overlay{padding-bottom:28px}
+.sit-card-overlay span{transition:transform .3s ease}
+.sit-card:hover .sit-card-overlay span{transform:translateY(-4px)}
+
+/* Form field focus animations */
+.form-group input,.form-group textarea{transition:box-shadow .3s ease,transform .2s ease}
+.form-group input:focus,.form-group textarea:focus{box-shadow:0 0 0 3px var(--mint-dim);transform:translateY(-1px)}
+
+/* Button hover pulse */
+.form-btn{position:relative;overflow:hidden}
+.form-btn::after{content:'';position:absolute;top:50%;left:50%;width:0;height:0;border-radius:50%;background:rgba(255,255,255,.15);transition:width .5s ease,height .5s ease,top .5s ease,left .5s ease;transform:translate(-50%,-50%)}
+.form-btn:hover::after{width:300px;height:300px}
+
+/* Area tag stagger */
+.area-tag{opacity:0;transform:translateY(10px);transition:opacity .4s ease,transform .4s ease,border-color .2s,color .2s}
+.areas-block.visible .area-tag{opacity:1;transform:translateY(0)}
+
+/* Sit tag stagger */
+.sit-tag{opacity:0;transform:translateY(10px);transition:opacity .4s ease,transform .4s ease,border-color .2s,color .2s}
+.sit-tags.visible .sit-tag{opacity:1;transform:translateY(0)}
+
+/* Smooth scroll indicator on hero */
+.scroll-indicator{position:absolute;bottom:32px;left:50%;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:8px;animation:fadeIn 1s 1.5s both}
+.scroll-indicator span{font-size:.7rem;color:var(--body-light);letter-spacing:.1em;text-transform:uppercase}
+.scroll-arrow{width:20px;height:20px;border-right:2px solid var(--mint);border-bottom:2px solid var(--mint);transform:rotate(45deg);animation:scrollBounce 2s infinite}
+@keyframes scrollBounce{0%,100%{transform:rotate(45deg) translate(0,0)}50%{transform:rotate(45deg) translate(4px,4px)}}
+
+/* ========== RESPONSIVE ========== */
+@media(max-width:900px){
+  .hero-inner{grid-template-columns:1fr;padding:120px 24px 60px}
+  .hero-title{font-size:2.8rem}
+  .card-form{max-width:100%}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:32px}
+  .services-grid{grid-template-columns:1fr;gap:40px}
+  .services-grid::before,.services-grid::after{display:none}
+  .gallery-section{grid-template-columns:1fr}
+  .sit-cards{grid-template-columns:1fr}
+  .about-contact-inner{grid-template-columns:1fr}
+  .form-row{grid-template-columns:1fr}
+  nav{padding:16px 20px}
+  .container{padding:0 20px}
+  .hero-inner{padding-left:20px;padding-right:20px}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV (matching template: logo left, nav+phone right) -->
+<nav id="nav">
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-letters"><span>C</span><span>H</span></div>
+    <div class="nav-logo-divider"></div>
+    <div class="nav-logo-sub">Cash Home Buyers</div>
+  </a>
+  <div class="nav-right">
+    <a href="#home" class="nav-link">Home</a>
+    <span class="nav-call-label">Call Us Direct</span>
+    <a href="tel:9196211248" class="nav-phone">919-621-1248</a>
+    <div class="nav-phone-line"></div>
+  </div>
+</nav>
+
+<!-- HERO (full-bleed photo, big text left, black form card right) -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <img src="images/1.png" alt="Distressed property exterior">
+  </div>
+  <div class="hero-inner">
+    <div class="hero-text-area">
+      <div class="hero-kicker">Cash Home Buyers — Garner &amp; Raleigh NC</div>
+      <h1 class="hero-title">SELL YOUR<br>HOUSE<br>FAST.</h1>
+      <p class="hero-desc">Skip the agents, skip the repairs, skip the waiting. CashHomesNC makes a fair cash offer on your home and can close in as few as 7 days. Local buyer, not a national chain.</p>
+    </div>
+    <div class="card-form">
+      <h3>GET YOUR CASH OFFER.</h3>
+      <p class="form-sub">Contact us for a free, no-obligation cash offer on your property.</p>
+      <div class="form-row">
+        <div class="form-group"><label>First Name *</label><input type="text" placeholder="Enter Your First Name"></div>
+        <div class="form-group"><label>Last Name *</label><input type="text" placeholder="Enter Your Last Name"></div>
+      </div>
+      <div class="form-group"><label>Phone *</label><input type="tel" placeholder="Enter Your Phone Number"></div>
+      <div class="form-group"><label>Email *</label><input type="email" placeholder="Enter Your Email"></div>
+      <div class="form-group"><label>Property Address *</label><input type="text" placeholder="Enter Your Property Address"></div>
+      <div class="form-group"><label>Tell Us Your Situation</label><textarea placeholder="Briefly describe your situation (optional)"></textarea></div>
+      <button class="form-btn">Get My Cash Offer Now!</button>
+    </div>
+  </div>
+  <div class="scroll-indicator"><span>Scroll</span><div class="scroll-arrow"></div></div>
+</section>
+<div class="stats-bar">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item reveal delay-1"><div class="stat-num" data-count="7">7</div><div class="stat-label">Day Close Available</div></div>
+      <div class="stat-item reveal delay-2"><div class="stat-num">$0</div><div class="stat-label">Fees or Commissions</div></div>
+      <div class="stat-item reveal delay-3"><div class="stat-num" data-count="87">87</div><div class="stat-label">Deals Closed</div></div>
+      <div class="stat-item reveal delay-4"><div class="stat-num">$26M+</div><div class="stat-label">Transaction Experience</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES (white section, matching template exactly) -->
+<section class="services-section">
+  <div class="container">
+    <div class="services-brand reveal">CashHomesNC</div>
+    <h2 class="services-title reveal delay-1">SELL YOUR HOME WITH EASE.</h2>
+    <div class="services-grid">
+      <div class="service-card reveal delay-2">
+        <div class="service-icon-wrap">
+          <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm7 13H5v-.23c0-.62.28-1.2.76-1.58C7.47 15.82 9.64 15 12 15s4.53.82 6.24 2.19c.48.38.76.97.76 1.58V19z"/></svg>
+        </div>
+        <h4>Free Consultation</h4>
+        <p>Tell us about your property and situation. Neal will personally evaluate your home and discuss your options — no cost, no obligation.</p>
+      </div>
+      <div class="service-card reveal delay-3">
+        <div class="service-icon-wrap">
+          <svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+        </div>
+        <h4>Fair Cash Offer</h4>
+        <p>Receive a transparent, no-pressure cash offer within 24 hours. We show our math — comparable sales, condition, and market data.</p>
+      </div>
+      <div class="service-card reveal delay-4">
+        <div class="service-icon-wrap">
+          <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+        </div>
+        <h4>Close &amp; Get Paid</h4>
+        <p>Pick your closing date — as soon as 7 days. We handle all the paperwork, pay all closing costs, and you walk away with cash in hand.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PHOTO GALLERY (two side-by-side images, matching template) -->
+<section class="gallery-section">
+  <div class="gallery-img reveal-scale">
+    <img src="images/4.png" alt="Beautiful craftsman home at dusk">
+  </div>
+  <div class="gallery-img reveal-scale delay-2">
+    <img src="images/3.png" alt="Sold for sale sign in front of house">
+  </div>
+</section>
+
+<!-- SITUATIONS (dark parallax section) -->
+<section class="situations-section">
+  <div class="situations-bg">
+    <img src="images/5.png" alt="Hands holding home">
+  </div>
+  <div class="container situations-inner">
+    <div class="section-kicker reveal">We Can Help</div>
+    <h2 class="section-heading reveal delay-1">ANY HOUSE. ANY SITUATION.</h2>
+    <p class="section-desc reveal delay-2">Whatever you're dealing with, there's a path forward. We buy houses in any condition and help homeowners through all kinds of situations.</p>
+    <div class="sit-cards">
+      <div class="sit-card reveal-scale delay-2">
+        <img src="images/2.png" alt="Older property exterior">
+        <div class="sit-card-overlay"><span>Inherited or Vacant</span></div>
+      </div>
+      <div class="sit-card reveal-scale delay-3">
+        <img src="images/1.png" alt="Property needing repairs">
+        <div class="sit-card-overlay"><span>Facing Foreclosure</span></div>
+      </div>
+      <div class="sit-card reveal-scale delay-4">
+        <img src="images/4.png" alt="Suburban home">
+        <div class="sit-card-overlay"><span>Tired Landlord</span></div>
+      </div>
+    </div>
+    <div class="sit-tags">
+      <span class="sit-tag">Divorce</span>
+      <span class="sit-tag">Major Repairs Needed</span>
+      <span class="sit-tag">Code Violations</span>
+      <span class="sit-tag">Job Relocation</span>
+      <span class="sit-tag">Behind on Payments</span>
+      <span class="sit-tag">Tax Liens</span>
+      <span class="sit-tag">Fire or Water Damage</span>
+      <span class="sit-tag">Hoarder Property</span>
+      <span class="sit-tag">Downsizing</span>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT + CONTACT (dark parallax, split layout matching template bottom) -->
+<section class="about-contact-section">
+  <div class="about-contact-bg">
+    <img src="images/6.png" alt="Bright home interior">
+  </div>
+  <div class="container about-contact-inner">
+    <!-- LEFT: About -->
+    <div class="about-area reveal-left">
+      <div class="kicker">More Info</div>
+      <h2>ABOUT NEAL.</h2>
+      <p>I'm Neal Isaacs, owner of CashHomesNC. Before getting into real estate, I spent a decade as a business broker right here in the Triangle — closing 87 deals totaling over $26 million in transaction value.</p>
+      <p>I learned how to evaluate value, negotiate fairly, and treat people right through every step of a deal. Now I bring that same discipline to buying houses. When I make you an offer, it's backed by real analysis — not a formula from a corporate playbook.</p>
+      <p>I live and invest in Garner. This is my community. When I say "local buyer," I mean it.</p>
+      <a href="#home" class="about-link">Get Your Cash Offer <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></a>
+      <div class="about-stats">
+        <div class="about-stat"><div class="a-num">$26M+</div><div class="a-label">In Transactions</div></div>
+        <div class="about-stat"><div class="a-num">87</div><div class="a-label">Deals Closed</div></div>
+        <div class="about-stat"><div class="a-num">10+</div><div class="a-label">Years Experience</div></div>
+      </div>
+
+      <!-- Service Areas -->
+      <div class="areas-block">
+        <h4>Areas We Serve</h4>
+        <div class="area-tags">
+          <span class="area-tag">Garner</span><span class="area-tag">Raleigh</span><span class="area-tag">Cary</span>
+          <span class="area-tag">Apex</span><span class="area-tag">Holly Springs</span><span class="area-tag">Fuquay-Varina</span>
+          <span class="area-tag">Clayton</span><span class="area-tag">Smithfield</span><span class="area-tag">Knightdale</span>
+          <span class="area-tag">Wendell</span><span class="area-tag">Zebulon</span><span class="area-tag">Wake Forest</span>
+          <span class="area-tag">Morrisville</span><span class="area-tag">Rolesville</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Contact form card (matching template exactly) -->
+    <div class="card-form reveal-right delay-2">
+      <h3>CONTACT US!</h3>
+      <p class="form-sub">Have questions? Want to discuss your property? Reach out — no pressure, no obligation.</p>
+      <div class="form-row">
+        <div class="form-group"><label>First Name *</label><input type="text" placeholder="Enter Your First Name"></div>
+        <div class="form-group"><label>Last Name *</label><input type="text" placeholder="Enter Your Last Name"></div>
+      </div>
+      <div class="form-group"><label>Email *</label><input type="email" placeholder="Enter Your Email"></div>
+      <div class="form-group"><label>Phone</label><input type="tel" placeholder="Enter Your Phone Number"></div>
+      <div class="form-group"><label>Message *</label><textarea placeholder="Enter Your Message"></textarea></div>
+      <button class="form-btn">Send Message</button>
+      <div style="margin-top:16px;font-size:.78rem;color:var(--body-light);line-height:1.7">
+        <div>📞 <a href="tel:9196211248" style="color:var(--mint)">919-621-1248</a></div>
+        <div>✉ <a href="mailto:imperatorholdingsre@gmail.com" style="color:var(--mint)">imperatorholdingsre@gmail.com</a></div>
+      </div>
+        <a href="#" class="footer-socials" style="display:inline-flex"><svg viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg></a>
+        <a href="#" class="footer-socials" style="display:inline-flex"><svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 01-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 017.8 2zm-.2 2A3.6 3.6 0 004 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 003.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 110 2.5 1.25 1.25 0 010-2.5zM12 7a5 5 0 110 10 5 5 0 010-10zm0 2a3 3 0 100 6 3 3 0 000-6z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container footer-inner">
+    <div class="footer-icon">
+      <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+    </div>
+    <div class="footer-copy">&copy; 2026 CashHomesNC — Imperator Holdings LLC. All rights reserved.</div>
+    <div class="footer-socials">
+      <a href="#"><svg viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg></a>
+      <a href="#"><svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 01-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 017.8 2zm-.2 2A3.6 3.6 0 004 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 003.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 110 2.5 1.25 1.25 0 010-2.5zM12 7a5 5 0 110 10 5 5 0 010-10zm0 2a3 3 0 100 6 3 3 0 000-6z"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Nav scroll effect
+window.addEventListener('scroll',()=>{document.getElementById('nav').classList.toggle('scrolled',window.scrollY>40)});
+
+// Smooth scroll for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',e=>{e.preventDefault();const t=document.querySelector(a.getAttribute('href'));if(t)t.scrollIntoView({behavior:'smooth'})})});
+
+// Scroll-triggered reveal animations
+const revealElements=document.querySelectorAll('.reveal,.reveal-left,.reveal-right,.reveal-scale');
+const revealObserver=new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add('visible');
+      // Don't unobserve — keep it one-time reveal
+    }
+  });
+},{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
+revealElements.forEach(el=>revealObserver.observe(el));
+
+// Staggered area tags
+const areaBlocks=document.querySelectorAll('.areas-block,.sit-tags');
+const tagObserver=new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add('visible');
+      const tags=entry.target.querySelectorAll('.area-tag,.sit-tag');
+      tags.forEach((tag,i)=>{tag.style.transitionDelay=(i*0.04)+'s'});
+    }
+  });
+},{threshold:0.2});
+areaBlocks.forEach(el=>tagObserver.observe(el));
+
+// Counter animation for stat numbers
+const counters=document.querySelectorAll('[data-count]');
+const counterObserver=new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      const el=entry.target;
+      const target=parseInt(el.dataset.count);
+      const duration=1200;
+      const start=performance.now();
+      const animate=(now)=>{
+        const elapsed=now-start;
+        const progress=Math.min(elapsed/duration,1);
+        const eased=1-Math.pow(1-progress,3); // easeOutCubic
+        el.textContent=Math.round(eased*target);
+        if(progress<1)requestAnimationFrame(animate);
+      };
+      requestAnimationFrame(animate);
+      counterObserver.unobserve(el);
+    }
+  });
+},{threshold:0.5});
+counters.forEach(el=>counterObserver.observe(el));
+
+// Parallax effect on background images
+const parallaxSections=document.querySelectorAll('.hero-bg,.situations-bg,.about-contact-bg');
+let ticking=false;
+window.addEventListener('scroll',()=>{
+  if(!ticking){
+    requestAnimationFrame(()=>{
+      parallaxSections.forEach(bg=>{
+        const section=bg.parentElement;
+        const rect=section.getBoundingClientRect();
+        const speed=0.3;
+        if(rect.bottom>0&&rect.top<window.innerHeight){
+          const offset=(rect.top*speed);
+          bg.style.transform=`translateY(${offset}px)`;
+        }
+      });
+      ticking=false;
+    });
+    ticking=true;
+  }
+});
+
+// Fade out scroll indicator on scroll
+const scrollInd=document.querySelector('.scroll-indicator');
+if(scrollInd){
+  window.addEventListener('scroll',()=>{
+    scrollInd.style.opacity=Math.max(0,1-window.scrollY/300);
+  });
+}
+</script>
+</body>
+</html>
